@@ -47,5 +47,24 @@
     "bloggify.js",
     "bloggify.json",
     "bloggify/"
-  ]
+  ],
+  "blah": {
+    "installation": [
+      {
+        "h3": "Using a bundler (Webpack, Browserify etc.)"
+      },
+      {
+        "p": "This module (and its dependencies) load JSON files using `require` calls without the `.json` extension (e.g. `require(\"./emojis\")`). If you get errors such as `Cannot find module \"./emojis\"` or `Cannot find module 'emoji-unicode-map'`, make sure your bundler resolves modules from `node_modules` and resolves the `.json` files. For Webpack, that means:"
+      },
+      {
+        "code": {
+          "language": "js",
+          "content": "resolve: {\n    extensions: [\".js\", \".json\"]\n}"
+        }
+      },
+      {
+        "p": "On Webpack 1, you also need the [`json-loader`](https://github.com/webpack-contrib/json-loader)."
+      }
+    ]
+  }
 }
