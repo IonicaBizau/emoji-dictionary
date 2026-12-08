@@ -20,6 +20,7 @@ yarn add emoji-dictionary
 
 ### Using a bundler (Webpack, Browserify etc.)
 
+
 This module (and its dependencies) load JSON files using `require` calls without the `.json` extension (e.g. `require("./emojis")`). If you get errors such as `Cannot find module "./emojis"` or `Cannot find module 'emoji-unicode-map'`, make sure your bundler resolves modules from `node_modules` and resolves the `.json` files. For Webpack, that means:
 
 ```js
@@ -28,8 +29,8 @@ resolve: {
 }
 ```
 
-On Webpack 1, you also need the [`json-loader`](https://github.com/webpack-contrib/json-loader).
 
+On Webpack 1, you also need the [`json-loader`](https://github.com/webpack-contrib/json-loader).
 ## :clipboard: Example
 
 ```js
@@ -68,7 +69,8 @@ console.log(emoji.names);
 
 ## :memo: Documentation
 
-### `getName(unicodeChar)`
+### `getName(unicodeChar)` <sup><small><kbd>function</kbd></small></sup>
+
 Gets the name of the unicode emoji.
 
 #### Params
@@ -77,9 +79,9 @@ Gets the name of the unicode emoji.
 #### Return
 - **String** The emoji name.
 
-### `getUnicode(name)`
-Gets the unicode character by providing the emoji name. Flags can also be
-found by their country code (e.g. `ua`) or full name (e.g. `united_states`).
+### `getUnicode(name)` <sup><small><kbd>function</kbd></small></sup>
+
+Gets the unicode character by providing the emoji name. Flags can also be found by their country code (e.g. `ua`) or full name (e.g. `united_states`).
 
 #### Params
 - **String** `name`: The emoji name.
